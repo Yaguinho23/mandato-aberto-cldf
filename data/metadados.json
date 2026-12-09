@@ -1,11 +1,11 @@
 {
-  "geradoEm": "2026-12-08T10:26:43.239Z",
+  "geradoEm": "2026-12-09T11:04:20.362Z",
   "fontes": [
     {
       "id": "deputados",
       "nome": "Deputados da legislatura 2023–2026 (site da CLDF)",
       "url": "https://www.cl.df.gov.br/deputados-2023-2026",
-      "coletadoEm": "2026-12-08T10:26:43.239Z",
+      "coletadoEm": "2026-12-09T11:04:20.362Z",
       "registros": 24,
       "ok": true
     },
@@ -13,15 +13,15 @@
       "id": "proposicoes",
       "nome": "Proposições (sistema PLe da CLDF)",
       "url": "https://ple.cl.df.gov.br/",
-      "coletadoEm": "2026-12-08T10:26:43.239Z",
-      "registros": 20106,
+      "coletadoEm": "2026-12-09T11:04:20.362Z",
+      "registros": 20156,
       "ok": true
     },
     {
       "id": "verba",
       "nome": "Verbas indenizatórias (dados abertos da CLDF)",
       "url": "https://dados.cl.df.gov.br/dataset/verbas-indenizatorias",
-      "coletadoEm": "2026-12-08T10:26:43.239Z",
+      "coletadoEm": "2026-12-09T11:04:20.362Z",
       "registros": 3166,
       "ok": true,
       "rejeitados": 17
@@ -30,7 +30,7 @@
       "id": "comissoes",
       "nome": "Comissões permanentes (site da CLDF)",
       "url": "https://www.cl.df.gov.br/comissoes-permanentes",
-      "coletadoEm": "2026-12-08T10:26:43.239Z",
+      "coletadoEm": "2026-12-09T11:04:20.362Z",
       "registros": 15,
       "ok": true
     },
@@ -38,7 +38,7 @@
       "id": "frentes",
       "nome": "Frentes parlamentares (site da CLDF)",
       "url": "https://www.cl.df.gov.br/frentes-parlamentares",
-      "coletadoEm": "2026-12-08T10:26:43.239Z",
+      "coletadoEm": "2026-12-09T11:04:20.362Z",
       "registros": 154,
       "ok": true
     }
