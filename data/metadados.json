@@ -1,11 +1,11 @@
 {
-  "geradoEm": "2026-12-22T16:57:07.917Z",
+  "geradoEm": "2026-12-23T16:43:06.665Z",
   "fontes": [
     {
       "id": "deputados",
       "nome": "Deputados da legislatura 2023–2026 (site da CLDF)",
       "url": "https://www.cl.df.gov.br/deputados-2023-2026",
-      "coletadoEm": "2026-12-22T16:57:07.917Z",
+      "coletadoEm": "2026-12-23T16:43:06.665Z",
       "registros": 24,
       "ok": true
     },
@@ -13,38 +13,34 @@
       "id": "proposicoes",
       "nome": "Proposições (sistema PLe da CLDF)",
       "url": "https://ple.cl.df.gov.br/",
-      "coletadoEm": "2026-12-21T19:10:15.118Z",
-      "registros": 20229,
-      "ok": false,
-      "erro": "Falha de rede em https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=0&size=1000&sort=id,asc: fetch failed"
+      "coletadoEm": "2026-12-23T16:43:06.665Z",
+      "registros": 20231,
+      "ok": true
     },
     {
       "id": "verba",
       "nome": "Verbas indenizatórias (dados abertos da CLDF)",
       "url": "https://dados.cl.df.gov.br/dataset/verbas-indenizatorias",
-      "coletadoEm": "2026-12-21T19:10:15.118Z",
+      "coletadoEm": "2026-12-23T16:43:06.665Z",
       "registros": 3188,
-      "ok": false,
-      "erro": "Falha de rede em https://dados.cl.df.gov.br/api/3/action/package_show?id=verbas-indenizatorias: fetch failed",
+      "ok": true,
       "rejeitados": 18
     },
     {
       "id": "comissoes",
       "nome": "Comissões permanentes (site da CLDF)",
       "url": "https://www.cl.df.gov.br/comissoes-permanentes",
-      "coletadoEm": "2026-12-21T19:10:15.118Z",
+      "coletadoEm": "2026-12-23T16:43:06.665Z",
       "registros": 15,
-      "ok": false,
-      "erro": "Falha de rede em https://www.cl.df.gov.br/comissoes-permanentes: fetch failed"
+      "ok": true
     },
     {
       "id": "frentes",
       "nome": "Frentes parlamentares (site da CLDF)",
       "url": "https://www.cl.df.gov.br/frentes-parlamentares",
-      "coletadoEm": "2026-12-21T19:10:15.118Z",
+      "coletadoEm": "2026-12-23T16:43:06.665Z",
       "registros": 154,
-      "ok": false,
-      "erro": "Falha de rede em https://www.cl.df.gov.br/frentes-parlamentares: fetch failed"
+      "ok": true
     }
   ]
 }
